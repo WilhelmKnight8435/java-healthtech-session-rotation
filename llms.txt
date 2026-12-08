@@ -1,0 +1,19 @@
+# java-healthtech-session-rotation
+
+> A teacherly Java example for rotating sessions around safe appointment operations.
+
+## What this repository proves
+
+User outcome: Shows a complete refresh, revoke, and appointment notification decision with a focused test.
+Use case: patient-safe session migration
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.auth.session.refresh`
+
+Infrai capabilities used: auth.session.create, auth.session.refresh, auth.session.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/healthtech/AppointmentSessionServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
